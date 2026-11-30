@@ -1,0 +1,25 @@
+2026/11/29-03:47:47.448 4a76 Reusing MANIFEST /home/dhruv/Desktop/allcropat/chromium(Nexusprimeomega)1/Default/IndexedDB/https_chat.deepseek.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/29-03:47:47.449 4a76 Recovering log #36
+2026/11/29-03:47:47.452 4a76 Reusing old log /home/dhruv/Desktop/allcropat/chromium(Nexusprimeomega)1/Default/IndexedDB/https_chat.deepseek.com_0.indexeddb.leveldb/000036.log 
+2026/11/29-03:47:47.457 4a76 Delete type=2 #35
+2026/11/29-03:47:47.483 4a76 Level-0 table #41: started
+2026/11/29-03:47:47.496 4a76 Level-0 table #41: 848 bytes OK
+2026/11/29-03:47:47.504 4a76 Delete type=0 #36
+2026/11/29-03:47:47.506 4a76 Manual compaction at level-0 from '\x00\x0d\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0e\x00\x00\x00' @ 0 : 0; will stop at '\x00\x0d\x00\x00\xc8 \x00l\x00o\x00c\x00a\x00l\x00-\x00f\x00o\x00r\x00a\x00g\x00e\x00-\x00d\x00e\x00t\x00e\x00c\x00t\x00-\x00b\x00l\x00o\x00b\x00-\x00s\x00u\x00p\x00p\x00o\x00r\x00t' @ 2860 : 0
+2026/11/29-03:47:47.506 4a76 Compacting 1@0 + 1@1 files
+2026/11/29-03:47:47.510 4a76 Generated table #42@0: 672 keys, 6742 bytes
+2026/11/29-03:47:47.510 4a76 Compacted 1@0 + 1@1 files => 6742 bytes
+2026/11/29-03:47:47.519 4a76 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/29-03:47:47.519 4a76 Delete type=2 #41
+2026/11/29-03:47:47.520 4a76 Manual compaction at level-0 from '\x00\x0d\x00\x00\xc8 \x00l\x00o\x00c\x00a\x00l\x00-\x00f\x00o\x00r\x00a\x00g\x00e\x00-\x00d\x00e\x00t\x00e\x00c\x00t\x00-\x00b\x00l\x00o\x00b\x00-\x00s\x00u\x00p\x00p\x00o\x00r\x00t' @ 2860 : 0 .. '\x00\x0e\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/11/29-03:47:49.863 4a82 Level-0 table #44: started
+2026/11/29-03:47:49.885 4a82 Level-0 table #44: 2379 bytes OK
+2026/11/29-03:47:49.898 4a82 Delete type=2 #38
+2026/11/29-03:47:49.898 4a82 Delete type=0 #40
+2026/11/29-03:47:49.924 4a76 Manual compaction at level-0 from '\x00\x10\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x11\x00\x00\x00' @ 0 : 0; will stop at '\x00\x10\x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 2971 : 1
+2026/11/29-03:47:49.925 4a76 Compacting 1@0 + 1@1 files
+2026/11/29-03:47:49.992 4a76 Generated table #45@0: 698 keys, 7059 bytes
+2026/11/29-03:47:49.992 4a76 Compacted 1@0 + 1@1 files => 7059 bytes
+2026/11/29-03:47:49.997 4a76 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/29-03:47:49.997 4a76 Delete type=2 #44
+2026/11/29-03:47:50.004 4a77 Manual compaction at level-0 from '\x00\x10\x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 2971 : 1 .. '\x00\x11\x00\x00\x00' @ 0 : 0; will stop at (end)
